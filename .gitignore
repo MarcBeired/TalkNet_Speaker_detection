@@ -1,0 +1,11 @@
+cat > .gitignore << 'EOF'
+TalkNet-ASD/
+*.mp4
+*.avi
+*.model
+*.pth
+*.pt
+*.sh
+__pycache__/
+*.pyc
+EOF
