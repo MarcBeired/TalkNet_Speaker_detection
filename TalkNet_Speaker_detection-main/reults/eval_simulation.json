@@ -1,0 +1,41 @@
+{
+  "mode": "simulation",
+  "config": {
+    "n_frames": 500,
+    "n_speakers": 2,
+    "min_score_threshold": 0.35
+  },
+  "detection_metrics": {
+    "TP": 394,
+    "FP": 18,
+    "FN": 0,
+    "TN": 88,
+    "Precision": 0.9563,
+    "Recall": 1.0,
+    "F1": 0.9777,
+    "Accuracy": 0.964,
+    "Specificity": 0.8302,
+    "mAP": 0.9896
+  },
+  "identity_accuracy": 1.0,
+  "latency_ms": {
+    "mean_ms": 18.19,
+    "std_ms": 4.3,
+    "p50_ms": 18.31,
+    "p90_ms": 23.55,
+    "p99_ms": 28.2,
+    "min_ms": 8.0,
+    "max_ms": 30.74,
+    "mean_fps": 55.0
+  },
+  "score_stats": {
+    "mean": 0.4145,
+    "std": 0.2608,
+    "min": 0.0,
+    "max": 1.0
+  },
+  "speaking_ratio": {
+    "speaker_0": 0.536,
+    "speaker_1": 0.252
+  }
+}

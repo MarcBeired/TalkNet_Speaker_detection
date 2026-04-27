@@ -1,0 +1,26 @@
+Evaluation Report
+Generated : 2026-04-25 20:05:45
+Log file  : C:\Users\DELL\Downloads\TalkNet_Speaker_detection-with-fixes\talknet\TalkNet_Speaker_detection-main\results\live_run.c
+
+=== Classification (VAD > 0.5 used as ground truth) ===
+Frames total             : 3131
+Precision                : 0.3223
+Recall                   : 0.9628
+F1                       : 0.4829
+Accuracy                 : 0.6813
+TP=466  FP=980  FN=18  TN=1667
+
+=== Latency & Throughput ===
+Mean FPS                 : 23.8
+Mean frame latency       : 45.6 ms
+p50 latency              : 37.2 ms
+p90 latency              : 85.3 ms
+p99 latency              : 133.6 ms
+
+=== System Consistency ===
+Prediction stability     : 0.9687  (1.0 = never flickers)
+VAD when SPEAKING        : 0.3720  (want high)
+VAD when SILENT          : 0.0928  (want low)
+Speaking frame ratio     : 0.4618
+Face detection rate      : 0.2185
+Avg faces per frame      : 0.22

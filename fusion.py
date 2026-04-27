@@ -29,7 +29,7 @@ class AudioVisualFusion:
     def fuse(self, face_id, visual_score, audio_vad):
         alpha = self._compute_alpha(audio_vad)
         raw_score = alpha * visual_score + (1.0 - alpha) * audio_vad
-
+            
         if face_id not in self._score_buffers:
             self._score_buffers[face_id] = collections.deque(maxlen=self.smoothing_window)
         self._score_buffers[face_id].append(raw_score)

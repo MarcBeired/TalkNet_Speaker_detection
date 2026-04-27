@@ -1,0 +1,27 @@
+ASD Evaluation Report
+==============================================================
+
+Mode   : simulation
+
+Detection Metrics
+----------------------------------------
+  Precision                    0.9563
+  Recall                       1.0000
+  F1                           0.9777
+  Accuracy                     0.9640
+  Specificity                  0.8302
+  mAP                          0.9896
+
+  Confusion matrix: TP=394 FP=18 FN=0 TN=88
+
+  Speaker Identity Accuracy: 1.0000
+
+Latency
+----------------------------------------
+  mean_ms                      18.19
+  p50_ms                       18.31
+  p90_ms                       23.55
+  p99_ms                       28.20
+  mean_fps                     55.00
+
+==============================================================
